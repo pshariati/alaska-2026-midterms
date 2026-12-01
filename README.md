@@ -42,10 +42,15 @@ cleared outputs and needs additional local inputs to run; see
 
 These records are a dated snapshot, not certified statewide totals. Raw CVRs and
 individual ballot exports are not redistributed here. The saved MDS fits use
-scikit-learn **1.6.1**; a controlled comparison with the corrected nonmetric-MDS
-solver has **not** been completed. Saved-score and matrix checks do not resolve
-that limitation. No new election fits or legislative experiments were run for
-this repository cleanup.
+**scikit-learn 1.6.1**. After recently identifying a few numerical tweaks and fixes
+in a newer version, we reran all completed statewide analyses using a
+**1.7.2-based implementation with our ordering-based first step**. **The main
+findings were unchanged:** candidate orderings, observed consistency rates, and
+descriptive results stayed the same. Exact candidate positions changed only
+slightly, while randomized baselines shifted by less than one percentage point,
+without changing the substantive conclusions. The updated code and results are
+saved separately and are not yet included in this repository. No legislative
+experiments were run.
 
 The candidate-axis approach is adapted from Mahshad Habibpourparizi's work and
 the [Bugs in Democracy project](https://github.com/SamWangPhD/bugs-in-democracy/tree/2b1e69572a32d866253170facd85abc36ef252c4).
